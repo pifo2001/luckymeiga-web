@@ -1,0 +1,7 @@
+/* Fuentes alojadas en la propia web (antes Google Fonts): así no se manda la IP del visitante a Google.
+   Licencia SIL OFL; los archivos salen de los paquetes @expo-google-fonts. */
+@font-face{font-family:'Alegreya';font-style:normal;font-weight:500;font-display:swap;src:url(Alegreya_500Medium.ttf) format('truetype')}
+@font-face{font-family:'Alegreya';font-style:normal;font-weight:700;font-display:swap;src:url(Alegreya_700Bold.ttf) format('truetype')}
+@font-face{font-family:'Alegreya';font-style:italic;font-weight:500;font-display:swap;src:url(Alegreya_500Medium_Italic.ttf) format('truetype')}
+@font-face{font-family:'Cinzel';font-style:normal;font-weight:700;font-display:swap;src:url(Cinzel_700Bold.ttf) format('truetype')}
+@font-face{font-family:'Cinzel Decorative';font-style:normal;font-weight:700;font-display:swap;src:url(CinzelDecorative_700Bold.ttf) format('truetype')}
