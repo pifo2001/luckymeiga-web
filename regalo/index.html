@@ -46,11 +46,15 @@ main.centro>img{width:auto!important;max-width:60%;max-height:25vh;margin-top:4p
 main.centro>p:last-of-type{font-size:16px;margin:6px 0 0}
 main.centro>p[style]{font-size:18px!important;margin:2px auto!important}
 /* Los dos pasos para quien aún no tiene la app: al instalarla, la suerte no llega sola; hay que volver a este enlace. */
-#pasos{max-width:360px;margin:12px auto 4px;text-align:left;font-size:17px;line-height:1.35}
+#pasos{max-width:360px;margin:12px auto 4px;font-size:17px;line-height:1.35}
 #pasos b{display:block;text-align:center;color:var(--oro);font:700 16px 'Cinzel',Georgia,serif;letter-spacing:.04em;margin-bottom:6px}
 #pasos p{display:flex;gap:10px;align-items:flex-start;margin:5px 0}
 #pasos i{flex:none;width:24px;height:24px;border:1px solid var(--oro);border-radius:50%;color:var(--oro);font:700 14px/22px 'Cinzel',Georgia,serif;text-align:center}
 #pasos strong{color:var(--oro)}
+#pasos{text-align:start}#pasos p.solo{justify-content:center;text-align:center}
+/* El árabe une las letras y el hindi las cuelga de una línea: separarlas las rompe, y necesitan más alto de línea. */
+:lang(ar) *,:lang(hi) *{letter-spacing:0!important}
+:lang(ar) main.centro>h1,:lang(hi) main.centro>h1{line-height:1.55}
 </style>
 </head><body>
 <header><a class="marca" href="/" aria-label="Lucky Meiga"><img src="/img/logo-oro.png" alt="Lucky Meiga" width="640" height="302" style="display:block;width:150px;height:auto;filter:drop-shadow(0 2px 8px rgba(0,0,0,.55))"></a><nav><a href="https://www.youtube.com/@LuckyMeiga" rel="noopener">YouTube</a><a href="/privacidad/">Privacidad</a><a href="mailto:info@getvisionclub.app">Contacto</a></nav></header>
@@ -60,34 +64,76 @@ main.centro>p[style]{font-size:18px!important;margin:2px auto!important}
 <div id="pasos"><b id="pasosTit">¿Aún no tienes la app?</b>
 <p id="paso1"><i>1</i><span>Descárgala: es gratis y sin registro.</span></p>
 <p id="paso2"><i>2</i><span>Vuelve aquí, o toca otra vez el enlace del mensaje, y pulsa <strong id="pasoBoton">«Recoger la suerte»</strong>.</span></p></div>
-<img id="huevo" src="/img/huevo-oro.png" alt="Huevo de oro" style="width:260px;filter:drop-shadow(0 0 60px rgba(245,197,66,.45))">
-<p>Recógela en la app y úsala cuando dudes: una pregunta a la Meiga, la ruleta o tus números.</p>
+<img id="huevo" src="/img/huevo-oro.png" alt="" style="width:260px;filter:drop-shadow(0 0 60px rgba(245,197,66,.45))">
+<p id="txt">Recógela en la app y úsala cuando dudes: una pregunta a la Meiga, la ruleta o tus números.</p>
 <div style="margin-top:26px"><video src="/video/lucky-meiga.mp4" poster="/video/portada.jpg" aria-label="Vídeo de presentación de Lucky Meiga" controls playsinline preload="none" style="width:100%;max-width:300px;aspect-ratio:768/1344;border-radius:18px;border:1px solid rgba(245,197,66,.35);box-shadow:0 10px 40px rgba(0,0,0,.5);background:#120a26"></video>
-<p style="font-size:15px;font-style:italic;color:var(--suave);margin:6px 0 0">Vídeo creado con ayuda de inteligencia artificial.</p></div>
-</main><footer>Lucky Meiga · Entretenimiento basado en el azar: no predice nada ni sustituye a ningún consejo profesional. Gratis y sin registro.
-<br>© 2026 VisionClub Team · <a href="/privacidad/">Privacidad</a> · <a href="https://www.youtube.com/@LuckyMeiga" rel="noopener">YouTube</a> · <a href="mailto:info@getvisionclub.app">info@getvisionclub.app</a></footer></body></html><script src="/tiendas.js"></script><script src="/abrir.js" defer></script>
+<p style="font-size:15px;font-style:italic;color:var(--suave);margin:6px 0 0" id="nota">Vídeo creado con ayuda de inteligencia artificial.</p></div>
+</main><footer>Lucky Meiga · <span id="pie">Entretenimiento basado en el azar: no predice nada ni sustituye a ningún consejo profesional. Gratis y sin registro.</span>
+<br>© 2026 VisionClub Team · <a id="priv" href="/privacidad/">Privacidad</a> · <a href="https://www.youtube.com/@LuckyMeiga" rel="noopener">YouTube</a> · <a href="mailto:info@getvisionclub.app">info@getvisionclub.app</a></footer></body></html><script src="/tiendas.js"></script><script src="/regalo/textos.js"></script><script src="/abrir.js" defer></script>
 <script>
-(function(){var p=new URLSearchParams(location.search),lim=function(v,n){return (v||'').replace(/[\r\n]+/g,' ').trim().slice(0,n)},de=lim(p.get('de'),24),para=lim(p.get('para'),24),texto=lim(p.get('t'),120),m=p.get('m');
-var $=function(i){return document.getElementById(i)};
-// Con nombre: «Pedro te manda suerte» (la suerte viene de una persona, no de «alguien»).
-if(de){$('de').textContent='Un regalo para ti, desde su huevo de castaño';$('titulo').textContent=de+' te manda suerte';document.title=de+' te manda suerte · Lucky Meiga';$('abrir').href='luckymeiga://regalo?de='+encodeURIComponent(de)}
-// Felicitación (m = ocasión): título de la ocasión, a quién va y, si lo hay, el mensaje personal. La app lo enseña en un pergamino.
-var T=['¡Feliz cumpleaños!','¡Feliz santo!','¡Feliz aniversario!','¡Enhorabuena!','¡Ánimo!','¡Hoy es tu día!'];
-if(/^[0-5]$/.test(m||'')){var tt=T[+m]+(para?' '+para:'');$('titulo').textContent=tt;document.title=tt+' · Lucky Meiga';
-$('de').textContent=(m==='4'?'La Meiga y el huevo de castaño mágico te mandan su fuerza':'La Meiga y el huevo de castaño mágico te felicitan')+(de?' · De parte de '+de:'');
-if(texto){var q=document.createElement('p');q.style.cssText='font-style:italic;font-size:22px;color:#f2d58a;max-width:520px;margin:6px auto';q.textContent='«'+texto+'»';$('titulo').after(q)}
-$('abrir').textContent='Abrir mi felicitación en la app';$('huevo').src='/img/huevo-lazo.png';$('huevo').alt='Huevo de castaño con lazo de oro';
-$('abrir').href='luckymeiga://regalo?'+p.toString();$('pasoBoton').textContent='«Abrir mi felicitación en la app»'}
-// Descargar sin salir de aquí. En iPhone se va directo a App Store: pasando por /app/, al volver a Safari quedaba
-// esa página («Un momento…») y no esta, que es la que tiene el botón de recoger.
-var A=window.TIENDAS||{},ua=navigator.userAgent||'',ios=/iPad|iPhone|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),and=/Android/.test(ua);
-var tienda=ios?A.ios:and?A.android:'';
-if(tienda)$('bajar').href=tienda;
-// Android sin ficha pública todavía: se dice claro en vez de mandar a descargar algo que no está.
-if(and&&!A.android){$('bajar').style.display='none';$('paso2').style.display='none';
-$('paso1').innerHTML='<span style="text-align:center;width:100%">Llega muy pronto a Google Play. Guarda el mensaje: cuando la tengas, toca otra vez el enlace y recoge tu regalo.</span>'}
-// Al volver de la tienda, lo que toca ahora es recoger.
-var fue=false;$('bajar').addEventListener('click',function(){fue=true});
-document.addEventListener('visibilitychange',function(){if(fue&&tienda&&!document.hidden){$('pasosTit').textContent='¿Ya la tienes?';$('paso1').style.display='none';$('paso2').innerHTML='<span style="text-align:center;width:100%">Pulsa <strong>'+$('pasoBoton').textContent+'</strong> aquí arriba.</span>'}});
+(function () {
+  var p = new URLSearchParams(location.search), $ = function (i) { return document.getElementById(i); };
+  var lim = function (v, n) { return (v || '').replace(/[\r\n]+/g, ' ').trim().slice(0, n); };
+  var de = lim(p.get('de'), 24), para = lim(p.get('para'), 24), texto = lim(p.get('t'), 120), m = p.get('m');
+
+  // Idioma: el primero del navegador que tengamos; si no hay ninguno, inglés, como en la app. ?l=de lo fuerza (para probar).
+  var L = window.TEXTOS || {}, id = 'en';
+  [p.get('l')].concat(navigator.languages || [navigator.language]).some(function (x) {
+    var c = String(x || '').slice(0, 2).toLowerCase();
+    return Object.prototype.hasOwnProperty.call(L, c) && (id = c);
+  });
+  var T = L[id];
+  if (!T) return; // sin textos.js se queda el español del HTML
+  document.documentElement.lang = id;
+  if (id === 'ar') document.documentElement.dir = 'rtl';
+
+  // Lo que llega en el enlace (nombres y mensaje) se pone siempre como texto, nunca como HTML.
+  var con = function (s, k, v) { return s.replace('{' + k + '}', function () { return v; }); };
+  var conBoton = function (el, s) {
+    var x = s.split('{boton}'), b = document.createElement('strong');
+    b.textContent = boton; el.textContent = ''; el.append(x[0], b, x[1]);
+  };
+  var fel = /^[0-5]$/.test(m || ''), boton = fel ? T.abrirFel : T.recoger;
+  var titulo = fel ? T.ocasiones[+m] + (para ? ' ' + para : '') : de ? con(T.tu, 'nombre', de) : T.titulo;
+  $('titulo').textContent = titulo;
+  document.title = titulo + ' · Lucky Meiga';
+  $('de').textContent = fel ? (m === '4' ? T.animo : T.felicitan) + (de ? ' · ' + con(T.deParte, 'de', de) : '') : de ? T.sub : T.subSin;
+  $('abrir').textContent = boton;
+  $('bajar').textContent = T.bajar;
+  $('txt').textContent = T.txt; $('nota').textContent = T.nota; $('pie').textContent = T.pie; $('priv').textContent = T.privacidad;
+  document.querySelector('video').setAttribute('aria-label', 'Lucky Meiga · ' + T.lema);
+  // El idioma de prueba no viaja a la app.
+  p.delete('l');
+  if (de || fel) $('abrir').href = 'luckymeiga://regalo?' + (fel ? p.toString() : 'de=' + encodeURIComponent(de));
+  if (fel) {
+    if (texto) {
+      var q = document.createElement('p');
+      q.dir = 'auto'; q.style.cssText = 'font-style:italic;font-size:22px;color:#f2d58a;max-width:520px;margin:6px auto';
+      q.textContent = '«' + texto + '»'; $('titulo').after(q);
+    }
+    $('huevo').src = '/img/huevo-lazo.png';
+  }
+
+  // Descargar sin salir de aquí. En iPhone se va directo a App Store: pasando por /app/, al volver a Safari quedaba
+  // esa página («Un momento…») y no esta, que es la que tiene el botón de recoger.
+  var A = window.TIENDAS || {}, ua = navigator.userAgent || '', and = /Android/.test(ua);
+  var ios = !and && (/iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1));
+  var tienda = ios ? A.ios : and ? A.android : '';
+  if (tienda) $('bajar').href = tienda;
+  // Un solo mensaje, sin números.
+  var solo = function (tit) {
+    $('pasosTit').textContent = tit; $('paso2').style.display = 'none';
+    $('paso1').className = 'solo'; $('paso1').textContent = '';
+    return $('paso1').appendChild(document.createElement('span'));
+  };
+  $('pasosTit').textContent = T.aun;
+  $('paso1').lastChild.textContent = T.p1;
+  conBoton($('paso2').lastChild, T.p2);
+  // Android sin ficha pública todavía: se dice claro en vez de mandar a descargar algo que no está.
+  if (and && !A.android) { $('bajar').style.display = 'none'; solo(T.aun).textContent = T.android; }
+  // Al volver de la tienda, lo que toca ahora es recoger.
+  var fue = false;
+  $('bajar').addEventListener('click', function () { fue = true; });
+  document.addEventListener('visibilitychange', function () { if (fue && tienda && !document.hidden) conBoton(solo(T.ya), T.pulsa); });
 })();
 </script>
