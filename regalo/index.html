@@ -93,11 +93,11 @@ main.centro>p[style]{font-size:18px!important;margin:2px auto!important}
     var x = s.split('{boton}'), b = document.createElement('strong');
     b.textContent = boton; el.textContent = ''; el.append(x[0], b, x[1]);
   };
-  var fel = /^[0-5]$/.test(m || ''), boton = fel ? T.abrirFel : T.recoger;
+  var fel = /^\d$/.test(m || '') && !!T.ocasiones[+m], boton = fel ? T.abrirFel : T.recoger;
   var titulo = fel ? T.ocasiones[+m] + (para ? ' ' + para : '') : de ? con(T.tu, 'nombre', de) : T.titulo;
   $('titulo').textContent = titulo;
   document.title = titulo + ' · Lucky Meiga';
-  $('de').textContent = fel ? (m === '4' ? T.animo : T.felicitan) + (de ? ' · ' + con(T.deParte, 'de', de) : '') : de ? T.sub : T.subSin;
+  $('de').textContent = fel ? (m === '4' ? T.animo : +m > 5 ? T.fiestas : T.felicitan) + (de ? ' · ' + con(T.deParte, 'de', de) : '') : de ? T.sub : T.subSin;
   $('abrir').textContent = boton;
   $('bajar').textContent = T.bajar;
   $('txt').textContent = T.txt; $('nota').textContent = T.nota; $('pie').textContent = T.pie; $('priv').textContent = T.privacidad;

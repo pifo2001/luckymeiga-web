@@ -25,10 +25,13 @@ window.TEXTOS={
    "¡Feliz aniversario!",
    "¡Enhorabuena!",
    "¡Ánimo!",
-   "¡Hoy es tu día!"
+   "¡Hoy es tu día!",
+   "¡Feliz Navidad!",
+   "¡Feliz Año Nuevo!"
   ],
   "felicitan": "La Meiga y el huevo de castaño mágico te felicitan",
   "animo": "La Meiga y el huevo de castaño mágico te mandan su fuerza",
+  "fiestas": "La Meiga y el huevo de castaño mágico te mandan toda su suerte",
   "deParte": "De parte de {de}"
  },
  "ca": {
@@ -56,10 +59,13 @@ window.TEXTOS={
    "Feliç aniversari de casament!",
    "Enhorabona!",
    "Ànim!",
-   "Avui és el teu dia!"
+   "Avui és el teu dia!",
+   "Bon Nadal!",
+   "Feliç Any Nou!"
   ],
   "felicitan": "La Meiga i l'ou de castanya màgic et feliciten",
   "animo": "La Meiga i l'ou de castanya màgic t'envien la seva força",
+  "fiestas": "La Meiga i l'ou de castanya màgic t'envien tota la seva sort",
   "deParte": "De part de {de}"
  },
  "en": {
@@ -87,10 +93,13 @@ window.TEXTOS={
    "Happy anniversary!",
    "Congratulations!",
    "Cheer up!",
-   "Today is your day!"
+   "Today is your day!",
+   "Merry Christmas!",
+   "Happy New Year!"
   ],
   "felicitan": "The Meiga and the magic chestnut egg are wishing you well",
   "animo": "The Meiga and the magic chestnut egg are sending you their strength",
+  "fiestas": "The Meiga and the magic chestnut egg are sending you all their luck",
   "deParte": "From {de}"
  },
  "fr": {
@@ -118,10 +127,13 @@ window.TEXTOS={
    "Joyeux anniversaire de couple !",
    "Félicitations !",
    "Courage !",
-   "Aujourd'hui, c'est ton jour !"
+   "Aujourd'hui, c'est ton jour !",
+   "Joyeux Noël !",
+   "Bonne année !"
   ],
   "felicitan": "La Meiga et l'œuf de châtaignier magique te félicitent",
   "animo": "La Meiga et l'œuf de châtaignier magique t'envoient leur force",
+  "fiestas": "La Meiga et l'œuf de châtaignier magique t'envoient toute leur chance",
   "deParte": "De la part de {de}"
  },
  "it": {
@@ -149,10 +161,13 @@ window.TEXTOS={
    "Buon anniversario!",
    "Congratulazioni!",
    "Coraggio!",
-   "Oggi è il tuo giorno!"
+   "Oggi è il tuo giorno!",
+   "Buon Natale!",
+   "Felice anno nuovo!"
   ],
   "felicitan": "La Meiga e l'uovo di castagno magico ti fanno gli auguri",
   "animo": "La Meiga e l'uovo di castagno magico ti mandano la loro forza",
+  "fiestas": "La Meiga e l'uovo di castagno magico ti mandano tutta la loro fortuna",
   "deParte": "Da parte di {de}"
  },
  "pt": {
@@ -180,10 +195,13 @@ window.TEXTOS={
    "Feliz aniversário!",
    "Parabéns!",
    "Força!",
-   "Hoje é o seu dia!"
+   "Hoje é o seu dia!",
+   "Feliz Natal!",
+   "Feliz Ano Novo!"
   ],
   "felicitan": "A Meiga e o ovo de castanheira mágico te dão os parabéns",
   "animo": "A Meiga e o ovo de castanheira mágico te mandam a força deles",
+  "fiestas": "A Meiga e o ovo de castanheira mágico te mandam toda a sorte deles",
   "deParte": "Da parte de {de}"
  },
  "de": {
@@ -211,10 +229,13 @@ window.TEXTOS={
    "Alles Gute zum Jahrestag!",
    "Herzlichen Glückwunsch!",
    "Kopf hoch!",
-   "Heute ist dein Tag!"
+   "Heute ist dein Tag!",
+   "Frohe Weihnachten!",
+   "Frohes neues Jahr!"
   ],
   "felicitan": "Die Meiga und das magische Kastanienei gratulieren dir",
   "animo": "Die Meiga und das magische Kastanienei schicken dir ihre Kraft",
+  "fiestas": "Die Meiga und das magische Kastanienei schicken dir ihr ganzes Glück",
   "deParte": "Von {de}"
  },
  "hi": {
@@ -242,10 +263,13 @@ window.TEXTOS={
    "सालगिरह मुबारक!",
    "बहुत-बहुत बधाई!",
    "हौसला रखिए!",
-   "आज आपका दिन है!"
+   "आज आपका दिन है!",
+   "क्रिसमस मुबारक!",
+   "नया साल मुबारक!"
   ],
   "felicitan": "मेइगा और जादुई शाहबलूत का अंडा आपको बधाई देते हैं",
   "animo": "मेइगा और जादुई शाहबलूत का अंडा आपको अपनी ताक़त भेजते हैं",
+  "fiestas": "मेइगा और जादुई शाहबलूत का अंडा आपको अपनी सारी क़िस्मत भेजते हैं",
   "deParte": "{de} की ओर से"
  },
  "ar": {
@@ -273,10 +297,13 @@ window.TEXTOS={
    "ذكرى سنوية سعيدة!",
    "مبروك!",
    "تشجّع!",
-   "اليوم يومك!"
+   "اليوم يومك!",
+   "كريسماس سعيد!",
+   "سنة جديدة سعيدة!"
   ],
   "felicitan": "المايغا وبيضة الكستناء السحرية تهنّئانك",
   "animo": "المايغا وبيضة الكستناء السحرية ترسلان إليك قوتهما",
+  "fiestas": "المايغا وبيضة الكستناء السحرية ترسلان إليك كلّ حظّهما",
   "deParte": "من {de}"
  },
  "ru": {
@@ -304,10 +331,13 @@ window.TEXTOS={
    "С годовщиной!",
    "Поздравляем!",
    "Держись!",
-   "Сегодня твой день!"
+   "Сегодня твой день!",
+   "С Рождеством!",
+   "С Новым годом!"
   ],
   "felicitan": "Мейга и волшебное каштановое яйцо тебя поздравляют",
   "animo": "Мейга и волшебное каштановое яйцо посылают тебе силу",
+  "fiestas": "Мейга и волшебное каштановое яйцо посылают тебе всю свою удачу",
   "deParte": "От {de}"
  },
  "ja": {
@@ -335,10 +365,13 @@ window.TEXTOS={
    "記念日おめでとう!",
    "おめでとう!",
    "がんばって!",
-   "今日はあなたの日!"
+   "今日はあなたの日!",
+   "メリークリスマス!",
+   "よい一年になりますように!"
   ],
   "felicitan": "メイガと魔法の栗の卵がお祝いします",
   "animo": "メイガと魔法の栗の卵が力を送ります",
+  "fiestas": "メイガと魔法の栗の卵がありったけの幸運を送ります",
   "deParte": "{de}より"
  },
  "ko": {
@@ -366,10 +399,13 @@ window.TEXTOS={
    "기념일 축하해요!",
    "축하해요!",
    "힘내요!",
-   "오늘은 당신의 날!"
+   "오늘은 당신의 날!",
+   "메리 크리스마스!",
+   "새해 복 많이 받으세요!"
   ],
   "felicitan": "메이가와 마법의 밤알이 축하해요",
   "animo": "메이가와 마법의 밤알이 힘을 보내요",
+  "fiestas": "메이가와 마법의 밤알이 모든 행운을 보내요",
   "deParte": "{de}님이"
  },
  "zh": {
@@ -397,10 +433,13 @@ window.TEXTOS={
    "纪念日快乐！",
    "恭喜你！",
    "加油！",
-   "今天是你的日子！"
+   "今天是你的日子！",
+   "圣诞快乐！",
+   "元旦快乐！"
   ],
   "felicitan": "梅伽和神奇的栗木蛋向你送上祝福",
   "animo": "梅伽和神奇的栗木蛋把力量送给你",
+  "fiestas": "梅伽和神奇的栗木蛋把全部好运送给你",
   "deParte": "来自{de}"
  }
 };
